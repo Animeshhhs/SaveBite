@@ -264,11 +264,3 @@ SaveBite/
 
 ---
 
-## Active Members
-- Caspar Hadley
-- Charlie Winders
-- Ben Parker
-- Eddie Allman
-- Rafe Crowley
-- Jason Yeung
-- Theo Chen
