@@ -46,7 +46,7 @@ export default function CookiePage() {
             <span className="basic-information website-name">SaveBite</span>:
           </p>
           <ul className="basic-information feedback h-card">
-            <li className="contact-other p-note">At our website: <a href="https://frontend-production-c253c.up.railway.app/support">https://frontend-production-c253c.up.railway.app/support</a></li>
+            <li className="contact-other p-note">At our website: <a href="https://save-bite-nine.vercel.app/support">https://save-bite-nine.vercel.app/support</a></li>
           </ul>
           <h3>Technical specifications</h3>
           <p>

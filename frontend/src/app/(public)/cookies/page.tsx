@@ -53,8 +53,8 @@ export default function CookiePage() {
             </li>
             <li>
               <strong>Website</strong> refers to SaveBite, accessible from{" "}
-              <a href="https://frontend-production-c253c.up.railway.app/" target="_blank">
-                https://frontend-production-c253c.up.railway.app/
+              <a href="https://save-bite-nine.vercel.app/" target="_blank">
+                https://save-bite-nine.vercel.app/
               </a>.
             </li>
             <li>
@@ -140,8 +140,8 @@ export default function CookiePage() {
           <ul className="ml-6">
             <li>
               By visiting this page on our website:{" "}
-              <a href="https://frontend-production-c253c.up.railway.app/support" target="_blank">
-                https://frontend-production-c253c.up.railway.app/support
+              <a href="https://save-bite-nine.vercel.app/support" target="_blank">
+                https://save-bite-nine.vercel.app/support
               </a>
             </li>
           </ul>

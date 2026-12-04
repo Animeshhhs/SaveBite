@@ -41,8 +41,8 @@ export default function TermsPage() {
             <li><strong>Third-Party Social Media Service</strong> means services provided by third parties.</li>
             <li>
               <strong>Website</strong> refers to SaveBite accessible from{" "}
-              <a href="https://frontend-production-c253c.up.railway.app/" target="_blank">
-                https://frontend-production-c253c.up.railway.app/
+              <a href="https://save-bite-nine.vercel.app/" target="_blank">
+                https://save-bite-nine.vercel.app/
               </a>
             </li>
             <li><strong>You</strong> means the user accessing the Service.</li>
@@ -184,7 +184,7 @@ export default function TermsPage() {
               <a href="/support"
                target="_blank"
                 className="link">
-                https://frontend-production-c253c.up.railway.app/support
+                https://save-bite-nine.vercel.app/support
               </a>
             </li>
           </ul>

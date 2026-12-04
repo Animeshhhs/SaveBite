@@ -20,7 +20,7 @@ export default function PrivacyPage() {
 
           <ul className="ml-6">
             <li>
-              Visit our website at <a href="https://frontend-production-c253c.up.railway.app/">https://frontend-production-c253c.up.railway.app/</a> or any website of ours that links to this Privacy Notice
+              Visit our website at <a href="https://save-bite-nine.vercel.app/">https://save-bite-nine.vercel.app/</a> or any website of ours that links to this Privacy Notice
             </li>
             <li>
               Use SaveBite. A marketplace connecting surplus food with the people who can actually use it.
